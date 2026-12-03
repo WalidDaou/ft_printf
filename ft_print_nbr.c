@@ -6,7 +6,7 @@
 /*   By: wdaou <wdaou@student.42beirut.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:08:53 by wdaou             #+#    #+#             */
-/*   Updated: 2026/12/03 15:09:09 by wdaou            ###   ########.fr       */
+/*   Updated: 2026/12/03 15:38:18 by wdaou            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,8 +52,8 @@ int	ft_print_ptr(void *p)
 {
 	int	len;
 
-    if (!p)
-	    return (ft_print_str(NULL_PTR));
+	if (!p)
+		return (ft_print_str(NULL_PTR));
 	len = ft_print_str("0x");
 	return (len + ft_print_hex((unsigned long)p, 'x'));
 }

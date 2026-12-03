@@ -6,13 +6,13 @@
 /*   By: wdaou <wdaou@student.42beirut.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:09:23 by wdaou             #+#    #+#             */
-/*   Updated: 2026/12/03 15:09:30 by wdaou            ###   ########.fr       */
+/*   Updated: 2026/12/03 15:37:44 by wdaou            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-//static int	ft_format_old(char c, va_list args)
+// static int	ft_format_old(char c, va_list args)
 //{
 //	if (c == 'c')
 //		return (ft_print_char(va_arg(args, int)));
