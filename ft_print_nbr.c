@@ -54,6 +54,7 @@ int	ft_print_ptr(void *p)
 
 	if (!p)
 		return (ft_print_str("(nil)"));
+//		return (ft_print_str("0x0"));
 	len = ft_print_str("0x");
 	return (len + ft_print_hex((unsigned long)p, 'x'));
 }
