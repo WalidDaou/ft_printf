@@ -33,4 +33,4 @@ Numbers are printed recursively (`n / base` first, then `n % base`), so digits c
 
 - `man 3 printf`, `man 3 stdarg`, `man 2 write`
 
-- AI usage: 
+- AI usage: AI was used to help write this README.
