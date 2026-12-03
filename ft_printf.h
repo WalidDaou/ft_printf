@@ -17,6 +17,12 @@
 # include <unistd.h>
 # include "libft/libft.h"
 
+# ifdef __APPLE__
+#  define NULL_PTR "0x0"
+# else
+#  define NULL_PTR "(nil)"
+# endif
+
 int	ft_printf(const char *format, ...);
 int	ft_print_char(char c);
 int	ft_print_str(char *s);
